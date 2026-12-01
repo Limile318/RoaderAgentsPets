@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "characterId": "roader-pixel",
+  "animationId": "idle-float-blink",
+  "name": "Roader 原创像素头像",
+  "author": "RoaderAgent project",
+  "license": "CC0-1.0 (original project pixel art)",
+  "source": "scripts/tools/BuiltinAtlasGenerator.java",
+  "usage": "builtin",
+  "atlas": "avatar.png",
+  "frameWidth": 64,
+  "frameHeight": 64,
+  "columns": 4,
+  "rows": 2,
+  "frameCount": 8,
+  "frameOrder": "row-major",
+  "loop": true,
+  "fps": 8,
+  "durationMs": 1800,
+  "frameDurationsMs": [240, 220, 200, 220, 220, 180, 260, 260]
+}

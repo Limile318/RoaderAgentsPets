@@ -1,0 +1,9 @@
+RoaderAgent 内置原创像素头像
+
+文件：avatar.png、avatar.json
+生成：scripts/tools/BuiltinAtlasGenerator.java（可复现）
+授权：CC0-1.0（本项目原创像素图形，可随 RoaderAgent 分发、修改和再使用）
+
+本目录另保留 v2.0 的 roader-model.json 与 frames/*.png 作为旧版兼容回退。
+旧版帧同样由 scripts/tools/BuiltinFrameGenerator.java 生成，授权同为 CC0-1.0。
+不包含任何第三方角色素材、Spine 运行库或 ArkPets 二进制。

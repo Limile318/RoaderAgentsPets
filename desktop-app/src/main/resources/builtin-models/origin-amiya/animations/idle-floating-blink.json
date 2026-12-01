@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "characterId": "origin-amiya",
+  "animationId": "idle-floating-blink",
+  "usage": "development-test",
+  "atlas": "idle-floating-blink.png",
+  "frameWidth": 160,
+  "frameHeight": 144,
+  "columns": 7,
+  "rows": 3,
+  "frameCount": 21,
+  "frameOrder": "row-major",
+  "loop": true,
+  "durationMs": 2700,
+  "frameDurationsMs": [150, 150, 150, 150, 150, 150, 40, 60, 90, 60, 60, 140, 150, 150, 150, 150, 150, 150, 150, 150, 150]
+}

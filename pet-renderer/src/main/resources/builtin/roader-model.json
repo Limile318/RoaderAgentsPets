@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "name": "Roader 原创几何角色",
+  "group": "内置原创",
+  "author": "RoaderAgent project",
+  "license": "CC0-1.0（本项目原创几何角色，可再分发）",
+  "source": "scripts/tools/BuiltinFrameGenerator.java",
+  "skins": [
+    {
+      "id": "default",
+      "name": "默认皮肤",
+      "actions": {
+        "idle": {
+          "fps": 6,
+          "loop": true,
+          "anchor": {"x": 128, "y": 300},
+          "frames": [{"file": "frames/idle-0.png"}, {"file": "frames/idle-1.png"}, {"file": "frames/idle-2.png"}, {"file": "frames/idle-3.png"}, {"file": "frames/idle-4.png"}, {"file": "frames/idle-5.png"}]
+        },
+        "work": {
+          "fps": 8,
+          "loop": true,
+          "anchor": {"x": 128, "y": 300},
+          "frames": [{"file": "frames/work-0.png"}, {"file": "frames/work-1.png"}, {"file": "frames/work-2.png"}, {"file": "frames/work-3.png"}, {"file": "frames/work-4.png"}, {"file": "frames/work-5.png"}]
+        },
+        "pending": {
+          "fps": 8,
+          "loop": false,
+          "anchor": {"x": 128, "y": 300},
+          "frames": [{"file": "frames/pending-0.png"}, {"file": "frames/pending-1.png"}, {"file": "frames/pending-2.png"}, {"file": "frames/pending-3.png"}]
+        },
+        "question": {
+          "fps": 6,
+          "loop": false,
+          "anchor": {"x": 128, "y": 300},
+          "frames": [{"file": "frames/question-0.png"}, {"file": "frames/question-1.png"}, {"file": "frames/question-2.png"}, {"file": "frames/question-3.png"}]
+        },
+        "finished": {
+          "fps": 8,
+          "loop": false,
+          "anchor": {"x": 128, "y": 300},
+          "frames": [{"file": "frames/finished-0.png"}, {"file": "frames/finished-1.png"}, {"file": "frames/finished-2.png"}, {"file": "frames/finished-3.png"}]
+        },
+        "error": {
+          "fps": 6,
+          "loop": false,
+          "anchor": {"x": 128, "y": 300},
+          "frames": [{"file": "frames/error-0.png"}, {"file": "frames/error-1.png"}, {"file": "frames/error-2.png"}, {"file": "frames/error-3.png"}]
+        },
+        "progress": {
+          "fps": 8,
+          "loop": false,
+          "anchor": {"x": 128, "y": 300},
+          "frames": [{"file": "frames/progress-0.png"}, {"file": "frames/progress-1.png"}, {"file": "frames/progress-2.png"}, {"file": "frames/progress-3.png"}]
+        },
+        "click": {
+          "fps": 12,
+          "loop": false,
+          "anchor": {"x": 128, "y": 300},
+          "frames": [{"file": "frames/click-0.png"}, {"file": "frames/click-1.png"}, {"file": "frames/click-2.png"}, {"file": "frames/click-3.png"}]
+        }
+      }
+    }
+  ]
+}

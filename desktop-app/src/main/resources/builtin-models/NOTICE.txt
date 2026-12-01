@@ -1,0 +1,19 @@
+RoaderAgent bundled dynamic avatar resources
+==========================================
+
+These four idle animation atlases are bundled for local acceptance of v0.3.8:
+
+- birthday-amiya
+- doctor-amiya
+- kaltsit
+- origin-amiya
+
+The source manifests currently carry the usage marker "development-test". They are
+shipped to make the four animations previewable and playable from a clean installation.
+
+Public distribution of these four assets requires a verifiable redistribution grant
+(author, source and license) recorded in docs/BUILTIN-ASSETS.md. Until that evidence is
+recorded, a public release does not satisfy the v0.3.8 distribution criterion.
+
+The built-in Roader pixel avatar under pet-renderer/src/main/resources/builtin remains
+the project's original CC0-1.0 asset and is unaffected by this notice.

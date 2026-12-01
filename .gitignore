@@ -1,0 +1,18 @@
+build/
+.gradle/
+out/
+*.iml
+.idea/
+*.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# User-provided ArkPets/Spine assets; not redistributable with this project
+characters/
+
+# Local product, architecture and acceptance documents are kept out of the published repo
+docs/
+archive/
+RoaderAgent-PRD-*.md
+analysis-roaderagent-*-architecture.md
