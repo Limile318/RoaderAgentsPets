@@ -329,6 +329,16 @@ public final class AppController
             saveSettings();
         }
         Path hookJar = paths.hookBridgeJar(hookJarArgument);
+        try
+        {
+            hookJar = ManagedHookBridge.install(hookJar, paths.hookBridgeDirectory());
+        }
+        catch (java.io.IOException exception)
+        {
+            diagnostics.add("Hook 桥托管副本准备失败，沿用成品内路径："
+                    + exception.getClass().getSimpleName());
+            hookJar = paths.hookBridgeJar(hookJarArgument);
+        }
         connectorService = new ConnectorService(settings, store, pipeName, hookJar,
                 paths.registrationDirectory().toString(), null, null);
         hookIngest = new HookIngestService(engine, () -> settings, windows::isFullscreen);

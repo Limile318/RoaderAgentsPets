@@ -65,6 +65,7 @@ public final class AppPaths
         Files.createDirectories(registrationDirectory());
         Files.createDirectories(credentialsDirectory());
         Files.createDirectories(dataDirectory.resolve("jna"));
+        Files.createDirectories(hookBridgeDirectory());
     }
 
     public Path dataDirectory()
@@ -101,6 +102,27 @@ public final class AppPaths
     public Path registrationDirectory()
     {
         return dataDirectory.resolve("registrations");
+    }
+
+    /**
+     * Stable per-user directory for the hook bridge. Codex stores an absolute command, so this
+     * location must not depend on the repository or app-image path.
+     *
+     * @return managed hook bridge directory
+     */
+    public Path hookBridgeDirectory()
+    {
+        return dataDirectory.resolve("hook-bridge");
+    }
+
+    /**
+     * Stable per-user hook bridge jar path used in generated hook commands.
+     *
+     * @return managed hook bridge jar
+     */
+    public Path managedHookBridgeJar()
+    {
+        return hookBridgeDirectory().resolve("roaderagent-hook-bridge-all.jar");
     }
 
     /**
